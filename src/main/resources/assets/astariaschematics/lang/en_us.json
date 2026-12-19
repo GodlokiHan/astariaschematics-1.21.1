@@ -1,0 +1,13 @@
+{
+  "itemGroup.astariaschematics": "Example Mod Tab",
+  "block.astariaschematics.example_block": "Example Block",
+  "item.astariaschematics.example_item": "Example Item",
+
+  "astariaschematics.configuration.title": "astariaschematics Configs",
+  "astariaschematics.configuration.section.astariaschematics.common.toml": "astariaschematics Configs",
+  "astariaschematics.configuration.section.astariaschematics.common.toml.title": "astariaschematics Configs",
+  "astariaschematics.configuration.items": "Item List",
+  "astariaschematics.configuration.logDirtBlock": "Log Dirt Block",
+  "astariaschematics.configuration.magicNumberIntroduction": "Magic Number Text",
+  "astariaschematics.configuration.magicNumber": "Magic Number"
+}
